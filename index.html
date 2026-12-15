@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hari Krishnan — aspiring Full-Stack Developer and B.Tech Information Technology student." />
+  <title>Hari Krishnan | Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Hari Krishnan home"><span>H</span>K.</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">☾</button>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <div class="eyebrow reveal"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
+          <p class="hero-kicker reveal delay-1">HELLO, I'M</p>
+          <h1 class="reveal delay-1">Hari<br><span>Krishnan.</span></h1>
+          <div class="role-line reveal delay-2"><span class="role-prefix">I'M AN</span> <span id="rotating-role">IT STUDENT</span><i class="typing-cursor"></i></div>
+          <p class="hero-description reveal delay-2">I turn ideas into clean, useful digital experiences through code, creativity, and curiosity.</p>
+          <div class="hero-actions reveal delay-3">
+            <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="text-link" href="#contact">Get in touch <span>→</span></a>
+          </div>
+          <div class="hero-meta reveal delay-3">
+            <span><i class="meta-line"></i> B.Tech Information Technology</span>
+            <span><i class="meta-line"></i> 2nd Year · Nandha College of Technology</span>
+          </div>
+        </div>
+        <div class="hero-visual reveal delay-2">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="visual-card">
+            <div class="visual-card-top"><span>DEVELOPER MODE</span><span class="live-dot"></span></div>
+            <div class="code-window">
+              <div class="code-dots"><i></i><i></i><i></i><span>hello_world.js</span></div>
+              <div class="code-lines">
+                <p><b>01</b> <span class="code-purple">const</span> developer = {</p>
+                <p><b>02</b> &nbsp; name: <span class="code-green">'Hari Krishnan'</span>,</p>
+                <p><b>03</b> &nbsp; focus: <span class="code-green">'Full-Stack'</span>,</p>
+                <p><b>04</b> &nbsp; learning: <span class="code-green">'Every day'</span>,</p>
+                <p><b>05</b> &nbsp; build: <span class="code-purple">() =&gt;</span> <span class="code-blue">'Ideas'</span></p>
+                <p><b>06</b> };</p>
+                <p class="code-comment"><b>07</b> // always curious, always creating ✦</p>
+              </div>
+            </div>
+            <div class="visual-bottom"><span class="visual-symbol">⌘</span><div><strong>Curious mind.</strong><small>Creative solutions.</small></div><span class="visual-arrow">↗</span></div>
+          </div>
+          <div class="floating-chip chip-one"><span>✳</span> Building the future</div>
+          <div class="floating-chip chip-two"><span>⌁</span> Learn · Build · Repeat</div>
+          <div class="hero-star star-one">✳</div><div class="hero-star star-two">✦</div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="about section section-dark" id="about">
+      <div class="container section-container">
+        <div class="section-heading reveal"><p class="section-label">01 / ABOUT ME</p><h2>Curiosity is my<br><span>starting point.</span></h2></div>
+        <div class="about-content">
+          <p class="about-lead reveal">I'm an enthusiastic Information Technology student with a passion for <em>software development</em>, web technologies, and solving real-world problems.</p>
+          <div class="about-details reveal delay-1">
+            <p>I enjoy exploring how technology works and turning what I learn into practical projects. My current toolkit includes C, C++, Python, Java, HTML, CSS, and JavaScript.</p>
+            <p>I'm working towards becoming a Full-Stack Developer — someone who can bring thoughtful ideas to life, from the interface people use to the systems behind it.</p>
+            <a class="text-link light-link" href="#contact">Let's connect <span>→</span></a>
+          </div>
+        </div>
+        <div class="stats-row reveal">
+          <div><strong>07</strong><span>CORE TECHNOLOGIES</span></div>
+          <div><strong>02</strong><span>YEAR OF STUDY</span></div>
+          <div><strong>∞</strong><span>THINGS TO LEARN</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="container section-container">
+        <div class="section-heading reveal"><p class="section-label">02 / MY TOOLKIT</p><h2>Tools I use to<br><span>make things happen.</span></h2></div>
+        <p class="section-intro reveal">A growing set of technologies I'm learning and using to build my developer foundation.</p>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><span class="skill-number">01</span><div class="skill-icon">C</div><h3>C</h3><p>Programming fundamentals</p><div class="skill-track"><i style="--level:72%"></i></div></article>
+          <article class="skill-card reveal delay-1"><span class="skill-number">02</span><div class="skill-icon">C<span>++</span></div><h3>C++</h3><p>Object-oriented programming</p><div class="skill-track"><i style="--level:68%"></i></div></article>
+          <article class="skill-card reveal delay-2"><span class="skill-number">03</span><div class="skill-icon python-icon">Py</div><h3>Python</h3><p>Logic and application development</p><div class="skill-track"><i style="--level:70%"></i></div></article>
+          <article class="skill-card reveal"><span class="skill-number">04</span><div class="skill-icon java-icon">♨</div><h3>Java</h3><p>Programming and OOP concepts</p><div class="skill-track"><i style="--level:60%"></i></div></article>
+          <article class="skill-card reveal delay-1"><span class="skill-number">05</span><div class="skill-icon html-icon">&lt;/&gt;</div><h3>HTML</h3><p>Semantic web structure</p><div class="skill-track"><i style="--level:82%"></i></div></article>
+          <article class="skill-card reveal delay-2"><span class="skill-number">06</span><div class="skill-icon css-icon">✳</div><h3>CSS</h3><p>Responsive visual design</p><div class="skill-track"><i style="--level:76%"></i></div></article>
+          <article class="skill-card reveal"><span class="skill-number">07</span><div class="skill-icon js-icon">JS</div><h3>JavaScript</h3><p>Interactive web experiences</p><div class="skill-track"><i style="--level:64%"></i></div></article>
+        </div>
+        <p class="skill-note">Progress bars are visual placeholders, not verified proficiency ratings. Adjust them to reflect your current skill level.</p>
+      </div>
+    </section>
+
+    <section class="projects section section-dark" id="projects">
+      <div class="container section-container">
+        <div class="section-heading reveal"><p class="section-label">03 / SELECTED IDEAS</p><h2>Ideas worth<br><span>bringing to life.</span></h2></div>
+        <p class="section-intro reveal">A selection of application concepts I've explored. Project status is shown honestly — update each card as your work progresses.</p>
+        <div class="project-toolbar reveal">
+          <div class="project-filters" role="group" aria-label="Filter projects">
+            <button class="filter-btn active" type="button" data-filter="all">All ideas <span>04</span></button>
+            <button class="filter-btn" type="button" data-filter="web">Web <span>02</span></button>
+            <button class="filter-btn" type="button" data-filter="ai">AI / ML <span>02</span></button>
+          </div>
+          <p class="filter-hint">Choose a category to explore</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-featured reveal" data-category="web" data-title="College Management System" data-details="A student-focused platform concept for organizing college fee categories, payments, and essential information. A future version could include student authentication, payment history, admin controls, and a responsive dashboard." data-stack="HTML · CSS · JavaScript · Backend">
+            <div class="project-art art-college"><div class="art-window"><div class="art-bar"><i></i><i></i><i></i></div><div class="art-layout"><div class="art-sidebar"></div><div class="art-content"><span></span><span></span><div class="art-boxes"><i></i><i></i><i></i></div><span></span></div></div></div><span class="art-index">01</span></div>
+            <div class="project-info"><div class="project-type">WEB APPLICATION · CONCEPT</div><h3>College Management System</h3><p>A student-focused platform concept for organizing college fee categories, payments, and essential information.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Backend</span></div></div>
+          </article>
+          <article class="project-card reveal delay-1" data-category="ai" data-title="AI Road Damage Detection" data-details="An idea for detecting road damage and helping people report potholes through an intelligent system. A future implementation could explore image classification, location tagging, and a reporting dashboard." data-stack="Python · AI · Computer Vision">
+            <div class="project-art art-ai"><div class="road-shape"><i></i><i></i><i></i></div><div class="scan-frame"><span></span><b>AI SCAN</b></div><span class="art-index">02</span></div>
+            <div class="project-info"><div class="project-type">AI / MACHINE LEARNING · CONCEPT</div><h3>AI Road Damage Detection</h3><p>An idea for detecting road damage and helping people report potholes through an intelligent system.</p><div class="tag-list"><span>Python</span><span>AI</span><span>Computer Vision</span></div></div>
+          </article>
+          <article class="project-card reveal" data-category="ai" data-title="PlantCare" data-details="A plant-care companion concept with plant identification and helpful watering and fertilizing reminders. It could grow into a simple plant library with personalized care schedules." data-stack="Web Development · AI">
+            <div class="project-art art-plant"><div class="plant-pot"><div class="plant-stem"></div><i></i><b></b><span></span></div><div class="plant-orbit"></div><span class="art-index">03</span></div>
+            <div class="project-info"><div class="project-type">LIFESTYLE APP · CONCEPT</div><h3>PlantCare</h3><p>A plant-care companion concept with plant identification and helpful watering and fertilizing reminders.</p><div class="tag-list"><span>Web Development</span><span>AI</span></div></div>
+          </article>
+          <article class="project-card reveal delay-1" data-category="web" data-title="College Question Generator" data-details="An educational tool concept to help students prepare by generating useful practice and revision questions. A future version could organize questions by subject, unit, and mark allocation." data-stack="Python · Web Development · AI">
+            <div class="project-art art-education"><div class="edu-sheet"><span></span><span></span><span></span><i>?</i><b></b></div><span class="art-index">04</span></div>
+            <div class="project-info"><div class="project-type">EDTECH · CONCEPT</div><h3>College Question Generator</h3><p>An educational tool concept to help students prepare by generating useful practice and revision questions.</p><div class="tag-list"><span>Python</span><span>Web Development</span><span>AI</span></div></div>
+          </article>
+        </div>
+        <p class="project-disclaimer">These are project concepts discussed during planning, not claims of completed or deployed products. Add live demos and repository links when available.</p>
+        <div class="project-modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+          <div class="modal-backdrop" data-close-modal></div>
+          <div class="modal-panel">
+            <button class="modal-close" type="button" aria-label="Close project details" data-close-modal>×</button>
+            <p class="section-label">PROJECT SNAPSHOT</p>
+            <h3 id="modal-title">Project title</h3>
+            <p id="modal-details"></p>
+            <div class="modal-stack" id="modal-stack"></div>
+            <p class="modal-note">Concept overview — update this panel as the project develops.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="education section" id="education">
+      <div class="container section-container education-layout">
+        <div class="section-heading reveal"><p class="section-label">04 / EDUCATION</p><h2>Learning today.<br><span>Building tomorrow.</span></h2></div>
+        <div class="education-card reveal delay-1">
+          <div class="edu-top"><span class="edu-icon">✦</span><span class="edu-status"><i></i> CURRENTLY STUDYING</span></div>
+          <p class="edu-degree">BACHELOR OF TECHNOLOGY</p>
+          <h3>Information Technology</h3>
+          <p class="edu-college">Nandha College of Technology</p>
+          <div class="edu-bottom"><span>2nd Year</span><span>India</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section section-dark" id="contact">
+      <div class="container contact-container">
+        <div class="section-heading reveal"><p class="section-label">05 / GET IN TOUCH</p><h2>Have an idea?<br><span>Let's make it real.</span></h2></div>
+        <div class="contact-bottom reveal delay-1">
+          <p>I'm always interested in learning, collaborating, and connecting with people who love building useful things with technology.</p>
+          <a class="button button-primary" href="mailto:harikrishnan12407@gmail.com">Say hello <span>↗</span></a>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <div class="form-heading"><h3>Send a quick message</h3><p>This opens your email app with your message ready to send.</p></div>
+          <div class="form-row">
+            <label>Your name<input type="text" id="sender-name" name="name" placeholder="Enter your name" required minlength="2"></label>
+            <label>Your email<input type="email" id="sender-email" name="email" placeholder="you@example.com" required></label>
+          </div>
+          <label>Message<textarea id="sender-message" name="message" rows="4" placeholder="Tell me what you'd like to build..." required minlength="8"></textarea></label>
+          <div class="form-submit-row"><button class="button button-primary" type="submit">Prepare email <span>↗</span></button><span class="form-feedback" id="form-feedback" aria-live="polite"></span></div>
+        </form>
+        <div class="contact-links reveal">
+          <a href="mailto:harikrishnan12407@gmail.com"><span>EMAIL</span><strong>harikrishnan12407@gmail.com</strong><i>↗</i></a>
+          <a href="https://github.com/harikrishnan12407-alt" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><strong>github.com/harikrishnan12407-alt</strong><i>↗</i></a>
+        </div>
+        <footer><a class="brand footer-brand" href="#home"><span>H</span>K.</a><p>Designed & built with curiosity by Hari Krishnan.</p><a href="#home" class="back-top">BACK TO TOP ↑</a><small>© <span id="year"></span> HARI KRISHNAN</small></footer>
+      </div>
+    </section>
+  </main>
+  <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
